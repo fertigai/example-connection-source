@@ -1,0 +1,41 @@
+{
+  "slug": "crm",
+  "name": "Example CRM",
+  "description": "Connect an Example CRM account to manage contacts.",
+  "category": "support",
+  "kind": "STANDARD",
+  "enabled": true,
+  "fields": [
+    {
+      "key": "base_url",
+      "label": "Base URL",
+      "kind": "URL",
+      "required": true,
+      "placeholder": "https://api.example.com",
+      "helper_text": "The API base URL for your Example CRM account."
+    },
+    {
+      "key": "api_key",
+      "label": "API key",
+      "kind": "PASSWORD",
+      "required": true,
+      "placeholder": "",
+      "helper_text": "Create an API key in your Example CRM account settings."
+    }
+  ],
+  "locales": {
+    "de": {
+      "description": "Verbinde ein Example-CRM-Konto, um Kontakte zu verwalten.",
+      "fields": {
+        "base_url": {
+          "label": "Basis-URL",
+          "helper_text": "Die API-Basis-URL für dein Example-CRM-Konto."
+        },
+        "api_key": {
+          "label": "API-Schlüssel",
+          "helper_text": "Erstelle einen API-Schlüssel in deinen Example-CRM-Kontoeinstellungen."
+        }
+      }
+    }
+  }
+}

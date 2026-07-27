@@ -1,0 +1,34 @@
+{
+  "key": "crm_create_contact",
+  "version": 1,
+  "name": "Create CRM contact",
+  "description": "Create a contact in Example CRM.",
+  "icon": "crm",
+  "category": "support",
+  "style": "CODE",
+  "requires_connection_slug": "crm",
+  "parameter_schema": {
+    "parameters": [
+      {
+        "key": "name",
+        "description": "Full name of the contact.",
+        "type": "STRING",
+        "required": true,
+        "enum_values": []
+      },
+      {
+        "key": "email",
+        "description": "Email address of the contact.",
+        "type": "STRING",
+        "required": true,
+        "enum_values": []
+      }
+    ]
+  },
+  "locales": {
+    "de": {
+      "name": "CRM-Kontakt erstellen",
+      "description": "Erstellt einen Kontakt in Example CRM."
+    }
+  }
+}
