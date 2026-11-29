@@ -15,5 +15,5 @@ export async function run(ctx) {
   if (!response.ok) {
     return { status: response.status, data: { error: `Example CRM create_contact failed: ${await response.text()}` } }
   }
-  return { status: response.status, data: await response.json() }
+  return { status: response.status, data: await response.json().catch(() => null) }
 }

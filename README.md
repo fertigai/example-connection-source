@@ -64,10 +64,10 @@ Every type returns the same envelope from `run(ctx)`:
 the catalogue shows the step once with a chip per type, and each picker offers
 only the variant that fits it. Every variant is its own preset, with its own
 `key`, `type`, `version`, script and parameters; variants of one step share the
-same `family` value. For example, a `crm_create_contact` tool and a
-`crm_create_contact_post` post-conversation function could both set
-`"family": "crm_create_contact"`. This example ships one variant, the
-post-conversation `crm_create_contact`, in family `crm_create_contact`.
+same `family` value. This example ships one variant, the post-conversation
+`crm_create_contact`, in family `crm_create_contact`; a tool variant added
+later would get its own key, such as `crm_create_contact_tool`, and set the
+same family.
 
 ## Naming
 
