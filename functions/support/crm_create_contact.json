@@ -1,11 +1,13 @@
 {
   "key": "crm_create_contact",
-  "version": 1,
+  "type": "post_conversation",
+  "family": "crm_create_contact",
+  "version": 2,
   "name": "Create CRM contact",
   "description": "Create a contact in Example CRM.",
   "icon": "crm",
   "category": "support",
-  "style": "CODE",
+  "style": "SCRIPT",
   "requires_connection_slug": "crm",
   "parameter_schema": {
     "parameters": [
