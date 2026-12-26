@@ -2,7 +2,7 @@
   "key": "crm_create_contact",
   "type": "post_conversation",
   "family": "crm_create_contact",
-  "version": 2,
+  "version": 3,
   "name": "Create CRM contact",
   "description": "Create a contact in Example CRM.",
   "icon": "crm",

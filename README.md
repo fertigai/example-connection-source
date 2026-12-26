@@ -124,9 +124,14 @@ node check.mjs
 ```
 
 It checks every example JSON file, including each preset's `type`, and
-exercises both scripts with a mocked `fetch`. The fertig.ai ingest validator
-performs the authoritative schema, category, namespacing, icon, and script
-checks.
+exercises both scripts with a mocked `fetch` that returns what the fertig.ai
+script runtime returns: a plain object with `status`, `ok`, `statusText`,
+`headers` and `body`, which is always text. There is no `response.json()` or
+`response.text()`. On a network failure `fetch` does not throw: `status` is `0`
+and `error` holds the reason.
+
+The fertig.ai ingest validator performs the authoritative schema, category,
+namespacing, icon, and script checks. It does not run the scripts.
 
 Push the release, then send its repository URL and commit or tag ref to
 fertig.ai for review. Workspaces can install only reviewed versions.

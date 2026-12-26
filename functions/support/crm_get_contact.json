@@ -1,12 +1,13 @@
 {
   "key": "crm_get_contact",
   "type": "tool",
-  "version": 2,
+  "version": 3,
   "name": "Get CRM contact",
   "description": "Fetch a contact from Example CRM by ID.",
   "icon": "crm",
   "category": "support",
   "style": "SCRIPT",
+  "effect": "read",
   "requires_connection_slug": "crm",
   "parameter_schema": {
     "parameters": [
