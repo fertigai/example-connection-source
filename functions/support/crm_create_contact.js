@@ -1,10 +1,10 @@
 export async function run(ctx) {
   const baseUrl = ctx.connection.base_url.replace(/\/$/, "")
-  const response = await fetch(`${baseUrl}/contacts`, {
+  const response = await fetch(baseUrl + "/contacts", {
     method: "POST",
     headers: {
-      "authorization": `Bearer ${ctx.connection.api_key}`,
-      "content-type": "application/json",
+      "Authorization": "Bearer " + ctx.connection.api_key,
+      "Content-Type": "application/json",
     },
     body: JSON.stringify({
       name: ctx.params.name,
@@ -13,7 +13,10 @@ export async function run(ctx) {
   })
 
   if (!response.ok) {
-    return { status: response.status, data: { error: `Example CRM create_contact failed: ${await response.text()}` } }
+    return {
+      status: response.status || 502,
+      data: { error: "Example CRM: " + (response.error ?? response.body) },
+    }
   }
-  return { status: response.status, data: await response.json().catch(() => null) }
+  return { status: response.status, data: response.body ? JSON.parse(response.body) : null }
 }

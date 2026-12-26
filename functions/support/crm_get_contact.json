@@ -1,7 +1,7 @@
 {
   "key": "crm_get_contact",
   "type": "tool",
-  "version": 2,
+  "version": 3,
   "name": "Get CRM contact",
   "description": "Fetch a contact from Example CRM by ID.",
   "icon": "crm",
